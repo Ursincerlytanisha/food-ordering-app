@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: food-app
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/food_app_db}
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:Y29tLWZvb2QtYXBwLXN1cGVyLXNlY3JldC1rZXktZm9yLWp3dC0yNTYtYml0}
+    expiration-ms: ${JWT_EXPIRATION_MS:86400000}
+  delivery:
+    free-threshold: 500.00
+    standard-fee: 40.00
